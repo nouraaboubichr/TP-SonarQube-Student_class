@@ -109,15 +109,11 @@ Pour comparer : après une première analyse, modifier une méthode ou ajouter u
 Arrêt sans supprimer les volumes : `docker compose down`.
 Ne pas utiliser `docker compose down -v` si vous souhaitez conserver vos données.
 
-## 9. Vérification réalisée sur ce projet
-Compilation Maven 3.9.9 sur Java 21, ciblant Java 17 (options source/target adaptées au compilateur de cet environnement) : BUILD SUCCESS, 13 tests réussis, 0 échec, 0 erreur.
-Le dossier verification contient le journal réel et le rapport JaCoCo généré. Couverture mesurée :
+<img width="499" height="305" alt="image" src="https://github.com/user-attachments/assets/9689f37d-2d1f-401c-9478-1b358ea9bb12" />
+<img width="506" height="158" alt="image" src="https://github.com/user-attachments/assets/6edbba22-3c7f-4c89-a97c-f1c1cd0cd991" />
+<img width="493" height="148" alt="image" src="https://github.com/user-attachments/assets/5c17bb4f-2bfc-413a-984b-f8420102db31" />
+<img width="443" height="227" alt="image" src="https://github.com/user-attachments/assets/ae96abbb-60a1-4144-a887-f755de579f47" />
 
-- INSTRUCTION: 119/119 (100.0 %)
-- BRANCH: 22/22 (100.0 %)
-- LINE: 27/27 (100.0 %)
-- COMPLEXITY: 16/16 (100.0 %)
-- METHOD: 5/5 (100.0 %)
-- CLASS: 2/2 (100.0 %)
 
-SonarQube n’a pas été démarré dans cet environnement (Docker indisponible). Les résultats Quality Gate, issues et autres métriques SonarQube restent à vérifier localement.
+
+
